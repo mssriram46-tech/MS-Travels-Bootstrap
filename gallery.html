@@ -1,0 +1,290 @@
+<html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gallery - MS Travels</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    background:#003566 !important;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:10px;
+}
+
+.nav-link:hover{
+    color:#ffc300 !important;
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1488646953014-85cb44e25828');
+    background-size:cover;
+    background-position:center;
+    height:60vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+/* Gallery */
+.gallery-card{
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.gallery-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.gallery-card:hover img{
+    transform:scale(1.08);
+}
+
+/* Reviews */
+.review-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    height:100%;
+}
+
+/* Stats */
+.stats{
+    background:#003566;
+    color:white;
+}
+
+/* Footer */
+footer{
+    background:#003566;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">MS Travels</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+<li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+<div>
+<h1 class="display-3 fw-bold">Travel Gallery</h1>
+<p class="lead">Explore Amazing Destinations With MS Travels</p>
+</div>
+</section>
+
+<!-- Gallery -->
+<section class="py-5">
+<div class="container">
+
+<h2 class="text-center mb-5">Popular Destinations</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="gallery-card">
+<img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2">
+</div>
+<h5 class="text-center mt-3">Goa Beaches</h5>
+</div>
+
+<div class="col-md-4">
+<div class="gallery-card">
+<img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944">
+</div>
+<h5 class="text-center mt-3">Kerala Backwaters</h5>
+</div>
+
+<div class="col-md-4">
+<div class="gallery-card">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+</div>
+<h5 class="text-center mt-3">Ooty Hills</h5>
+</div>
+
+<div class="col-md-4">
+<div class="gallery-card">
+<img src="https://images.unsplash.com/photo-1518684079-3c830dcef090">
+</div>
+<h5 class="text-center mt-3">Dubai City</h5>
+</div>
+
+<div class="col-md-4">
+<div class="gallery-card">
+<img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd">
+</div>
+<h5 class="text-center mt-3">Maldives Resort</h5>
+</div>
+
+<div class="col-md-4">
+<div class="gallery-card">
+<img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29">
+</div>
+<h5 class="text-center mt-3">Switzerland Alps</h5>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- About -->
+<section class="bg-light py-5">
+<div class="container text-center">
+
+<h2>Travel Memories</h2>
+
+<p class="lead">
+Every journey tells a story. Our gallery showcases beautiful moments from family vacations, honeymoon trips, adventure tours, and international holidays organized by MS Travels.
+</p>
+
+</div>
+</section>
+
+<!-- Statistics -->
+<section class="stats py-5">
+<div class="container">
+
+<div class="row text-center">
+
+<div class="col-md-3">
+<h2>1000+</h2>
+<p>Happy Travelers</p>
+</div>
+
+<div class="col-md-3">
+<h2>150+</h2>
+<p>Tour Packages</p>
+</div>
+
+<div class="col-md-3">
+<h2>50+</h2>
+<p>Destinations</p>
+</div>
+
+<div class="col-md-3">
+<h2>24/7</h2>
+<p>Support</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- Reviews -->
+<section class="py-5">
+<div class="container">
+
+<h2 class="text-center mb-5">Customer Reviews</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="review-card">
+<h5>★★★★★</h5>
+<p>Amazing trip planning and excellent support throughout the journey.</p>
+<b>Ramesh Kumar</b>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="review-card">
+<h5>★★★★★</h5>
+<p>Wonderful hotel arrangements and comfortable transportation.</p>
+<b>Priya S</b>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="review-card">
+<h5>★★★★★</h5>
+<p>The best travel agency experience. Highly recommended.</p>
+<b>Arun Raj</b>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<p class="mb-0">© 2026 MS Travels. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+```

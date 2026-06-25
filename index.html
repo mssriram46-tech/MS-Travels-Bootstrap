@@ -1,0 +1,1103 @@
+<html lang="en">
+<head>
+<link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MS Travels - Explore The World</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+.navbar{
+background:#003566;
+}
+
+.navbar-brand{
+font-size:28px;
+font-weight:bold;
+color:#fff !important;
+}
+
+.nav-link{
+color:#fff !important;
+margin-left:10px;
+}
+
+.hero{
+height:90vh;
+background:url('https://png.pngtree.com/thumb_back/fh260/background/20240913/pngtree-stunning-red-and-blue-smoke-images-for-download-image_16191211.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.5);
+padding:40px;
+border-radius:15px;
+}
+
+.hero h1{
+font-size:60px;
+font-weight:bold;
+}
+
+.hero p{
+font-size:20px;
+}
+
+.section-title{
+font-weight:bold;
+color:#003566;
+margin-bottom:30px;
+}
+
+.card{
+transition:.4s;
+border:none;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.package-img{
+height:250px;
+object-fit:cover;
+}
+
+.counter{
+background:#003566;
+color:white;
+padding:60px 0;
+}
+
+.testimonial{
+background:#f8f9fa;
+padding:60px 0;
+}
+
+.footer{
+background:#001d3d;
+color:white;
+padding:40px 0;
+}
+
+.footer a{
+color:white;
+text-decoration:none;
+}
+
+.btn-custom{
+background:#ffc300;
+border:none;
+}
+
+.btn-custom:hover{
+background:#ffb703;
+}
+.body{
+color:red;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+<div class="container">
+
+<a class="navbar-brand" href="#">MS Travels</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item active">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="about.html">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="services.html">Services</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="packages.html">Packages</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="gallery.html">Gallery</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="booking.html">Booking</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Explore The World With MS Travels</h1>
+
+<p>Your Journey Begins Here</p>
+
+<a href="booking.html" class="btn btn-custom btn-lg mt-3">
+Book Your Trip
+</a>
+
+</div>
+
+</section>
+
+<!-- Packages -->
+
+<section class="container py-5">
+
+<h2 class="text-center section-title">
+Popular Tour Packages
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1519046904884-53103b34b206"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Goa Beach Tour</h4>
+
+<p>3 Days / 2 Nights</p>
+
+<h5>₹9,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Kerala Tour</h4>
+
+<p>5 Days / 4 Nights</p>
+
+<h5>₹15,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Ooty Package</h4>
+
+<p>2 Days / 1 Night</p>
+
+<h5>₹6,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="container py-5">
+
+<h2 class="text-center section-title">
+North India Tour Packages
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://gtholidays-in-files.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/05/08144820/agra-fort-in-north-india-tour-packages.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Thar Desert Rajasthan</h4>
+
+<p>3 Days / 2 Nights</p>
+
+<h5>₹19,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://gtholidays-in-files.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/05/08144827/north-india-tour-packages-768x414.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4> Delhi</h4>
+
+<p>3 Days / 2 Nights</p>
+
+<h5>₹13,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://gtholidays-in-files.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/05/08144825/lotus-temple-in-north-india-tour-packages.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>The Himalayas</h4>
+
+<p>5 Days / 4 Night</p>
+
+<h5>₹16,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="container py-5">
+
+<h2 class="text-center section-title">
+Bulgaria Tour Packages
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://gtholidays-in-files.s3.ap-south-1.amazonaws.com/wp-content/uploads/2019/11/31103831/bulgaria-packages-from-india.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Sofia</h4>
+
+<p>2 Days / 1 Nights</p>
+
+<h5>₹10,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://gtholidays-in-files.s3.ap-south-1.amazonaws.com/wp-content/uploads/2019/11/31103828/bulgaria-tour-package.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Action Aquapark</h4>
+
+<p>7 Days / 5 Nights</p>
+
+<h5>₹19,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Museum of illusions</h4>
+
+<p>2 Days / 1 Night</p>
+
+<h5>₹6,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="container py-5">
+
+<h2 class="text-center section-title">
+India Honeymoon Packages
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://www.gtholidays.in/wp-content/uploads/2019/07/couple-honeymoon-package-870x555.jpeg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Baratang Island</h4>
+
+<p>4 Days / 3 Nights</p>
+
+<h5>₹29,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://www.gtholidays.in/wp-content/uploads/2019/07/Beach-couple-3-870x555.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Kochi</h4>
+
+<p>5 Days / 4 Nights</p>
+
+<h5>₹15,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://www.gtholidays.in/wp-content/uploads/2019/07/port-at-kerala-870x555.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Munnar</h4>
+
+<p>2 Days / 1 Night</p>
+
+<h5>₹6,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="container py-5">
+
+<h2 class="text-center section-title">
+Holyland Pilgrimage Tour
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://www.gtholidays.in/wp-content/uploads/2019/07/Egypt-international-family-trip-packages-870x555.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Cairo</h4>
+
+<p>4 Nights 5 Days</p>
+
+<h5>₹39,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://www.gtholidays.in/wp-content/uploads/2019/07/Cario-international-tour-pakage-870x555.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Alexandria</h4>
+
+<p>5 Days / 4 Nights</p>
+
+<h5>₹23,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://www.gtholidays.in/wp-content/uploads/2019/07/Egypt-holiday-trips-870x555.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Israel</h4>
+
+<p>2 Days / 1 Night</p>
+
+<h5>₹6,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="container py-5">
+
+<h2 class="text-center section-title">
+Super Saver Malaysian Dream Package
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://www.gtholidays.in/wp-content/uploads/2019/07/Kuala-Lumpur-malaysia-honeymoon-trip-870x555.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4> Bustling Capital Cities</h4>
+
+<p>3 Days / </p>
+
+<h5>₹40,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://www.gtholidays.in/wp-content/uploads/2019/07/Batu-Caves-Temple-In-Kuala-Lumpur-Malaysia-870x555.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Batu Caves</h4>
+
+<p>5 Days / 4 Nights</p>
+
+<h5>₹46,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Ooty Package</h4>
+
+<p>2 Days / 1 Night</p>
+
+<h5>₹6,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="container py-5">
+
+<h2 class="text-center section-title">
+Popular Tour Packages
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1519046904884-53103b34b206"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Goa Beach Tour</h4>
+
+<p>3 Days / 2 Nights</p>
+
+<h5>₹9,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Kerala Tour</h4>
+
+<p>5 Days / 4 Nights</p>
+
+<h5>₹15,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Ooty Package</h4>
+
+<p>2 Days / 1 Night</p>
+
+<h5>₹6,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="container py-5">
+
+<h2 class="text-center section-title">
+South India Tour Packages
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://gtholidays-in-files.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/03/18103933/kerala-south-india-tour-packages.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Kodaikanal</h4>
+
+<p>3 Days / 2 Nights</p>
+
+<h5>₹9,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://www.gtholidays.in/wp-content/uploads/2019/07/port-at-kerala-870x555.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Kochi - Munnar</h4>
+
+<p>5 Days / 4 Nights</p>
+
+<h5>₹15,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://gtholidays-in-files.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/04/10171340/kerala-thekkady-tour-packages.jpg"
+class="card-img-top package-img">
+
+<div class="card-body">
+
+<h4>Thekkady</h4>
+
+<p>4 Days / 3 Night</p>
+
+<h5>₹6,999</h5>
+
+<a href="booking.html"
+class="btn btn-primary">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Why Choose Us -->
+
+<section class="container py-5">
+
+<h2 class="text-center section-title">
+Why Choose MS Travels
+</h2>
+
+<div class="row text-center">
+
+<div class="col-md-3">
+<h1>✈️</h1>
+<h5>Flight Booking</h5>
+</div>
+
+<div class="col-md-3">
+<h1>🏨</h1>
+<h5>Hotel Booking</h5>
+</div>
+
+<div class="col-md-3">
+<h1>🚌</h1>
+<h5>Luxury Transport</h5>
+</div>
+
+<div class="col-md-3">
+<h1>🌍</h1>
+<h5>Worldwide Tours</h5>
+</div>
+
+</div>
+
+</section>
+
+<!-- Counter -->
+
+<section class="counter">
+
+<div class="container">
+
+<div class="row text-center">
+
+<div class="col-md-3">
+<h1>5000+</h1>
+<p>Happy Customers</p>
+</div>
+
+<div class="col-md-3">
+<h1>200+</h1>
+<p>Tour Packages</p>
+</div>
+
+<div class="col-md-3">
+<h1>50+</h1>
+<p>Destinations</p>
+</div>
+
+<div class="col-md-3">
+<h1>10+</h1>
+<p>Years Experience</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Testimonials -->
+
+<section class="testimonial">
+
+<div class="container">
+
+<h2 class="text-center section-title">
+Customer Reviews
+</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card p-4">
+
+<h5>Ramesh</h5>
+
+<p>
+Excellent service and memorable trip.
+Highly recommended.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-4">
+
+<h5>Priya</h5>
+
+<p>
+Affordable packages and friendly staff.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-4">
+
+<h5>Arun</h5>
+
+<p>
+Best travel company for family vacations.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer class="footer">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-4">
+
+<h4>MS Travels</h4>
+
+<p>
+Explore amazing destinations with comfort and confidence.
+</p>
+
+</div>
+
+<div class="col-md-4">
+
+<h4>Quick Links</h4>
+
+<ul class="list-unstyled">
+
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="col-md-4">
+
+<h4>Contact</h4>
+
+<p>Chennai, Tamil Nadu</p>
+<p>+91 9876543210</p>
+<p>info@mstravels.com</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<div class="text-center">
+
+<p>
+© 2026 MS Travels. All Rights Reserved.
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
